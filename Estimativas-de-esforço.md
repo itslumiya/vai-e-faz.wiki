@@ -68,14 +68,14 @@ UC04   - Ferramenta de gestão financeira | Complexa   - Cliente interagindo com
 
 </html>
 <h2> Esforço, prazo e custo </h2>
-PUC total = 17
-Horas por PUC = 20
-Horas totais = PUC * Horas por PUC = 17 * 20 = 340
-Valor hora: R$70,00
-Custo total = Total horas * valor horas = 340 * 70 = R$23.800,00
-
-Tamanho da equipe = 3 pessoas
-Expediente = 8 horas p/dia
+PUC total = 17 <br>
+Horas por PUC = 20 <br>
+Horas totais = PUC * Horas por PUC = 17 * 20 = 340 <br>
+Valor hora: R$70,00 <br>
+Custo total = Total horas * valor horas = 340 * 70 = R$23.800,00 <br>
+<br>
+Tamanho da equipe = 3 pessoas <br>
+Expediente = 8 horas p/dia <br>
 Prazo = Horas totais / (equipe * expediente) = 14,16 ~= 15 dias
 
 
