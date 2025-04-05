@@ -72,7 +72,8 @@ PUC total = 17 <br>
 Horas por PUC = 20 <br>
 Horas totais = PUC * Horas por PUC = 17 * 20 = 340 <br>
 Valor hora: R$70,00 <br>
-Custo total = Total horas * valor horas = 340 * 70 = R$23.800,00 <br>
+Custo final = Total horas * valor horas = 340 * 70 = R$23.800,00 <br>
+Custo com taxa de risco = custo final * 1,2 = R$28.560,00 
 <br>
 Tamanho da equipe = 3 pessoas <br>
 Expediente = 8 horas p/dia <br>
