@@ -76,7 +76,7 @@ td
 ID | Descrição do Risco | Fonte | Mitigação | Contingência | Probabilidade | Impacto | Importância
 -- | -- | -- | -- | -- | -- | -- | --
 RISK01 | Preocupações   dos usuários com privacidade de dados pessoais e financeiros | Pessoa | Transparência   no uso de dados e destaque para a política de privacidade | Criptografia de   dados sensíveis e opção de exclusão de dados | Alta | Alta | Alta
-RISK02 | Contéudos ou   ferramentas  disponibilizadas não   satisfazem o usuário | Projeto | Criar o   conteúdo com base em pesquisa e entrevista com nosso publico alvo | Manter a   curadoria de conteúdo e permitir sugestões via feedback | Alta | Média | Alta
+RISK02 | Contéudos ou   ferramentas  disponibilizadas não   satisfazem o usuário | Projeto | Criar o   conteúdo com base em pesquisa e entrevista com nosso publico alvo | Manter a   curadoria para atualização de conteúdo e permitir sugestões via feedback | Alta | Média | Alta
 RISK03 | O app pode ter   baixa performance em celulares com hardware mais limitado | Tecnologia | Otimização do   código | Limitar   recursos em dispositivos não suportados. | Média | Baixa | Baixa
 
 
