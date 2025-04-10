@@ -1,1 +1,3 @@
 # Projeto Vai e Faz
+
+Aplicativo criado com objetivo de ajudar jovens que estão entrando na vida adulta e sem o conhecimento necessário a se tornarem independentes, por meio de uma consolidação de informações em uma linguagem acessível, vídeos, tutoriais e guias. Focamos em guiar os jovens a aprenderem as tarefas básicas necessárias para se tornarem adultos auto suficientes de maneira descomplicada, assim garantindo um maior bem-estar para os usuários a partir de gestão financeira, gestão de tempo, disciplina, organização e maior amparo para lidar com adversidades.
