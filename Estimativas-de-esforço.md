@@ -68,15 +68,15 @@ UC04   - Ferramenta de gestão financeira | Complexa   - Cliente interagindo com
 
 </html>
 <h2> Esforço, prazo e custo </h2>
-PUC total = 17 <br>
+PUC Total = 17 <br>
 Horas por PUC = 20 <br>
-Horas totais = PUC * Horas por PUC = 17 * 20 = 340 <br>
-Valor hora: R$70,00 <br>
-Custo final = Total horas * valor horas = 340 * 70 = R$23.800,00 <br>
-Custo com taxa de risco = custo final * 1,2 = R$28.560,00 
+Mínimo de horas = 340 <br>
+Valor hora = R$70,00 <br>
+Expediente = 8 horas por dia <br>
+Equipe = 3 pessoas <br>
+Prazo minimo = horas totais / (equipe * expediente) = 14,16 ~= 15 dias <br>
 <br>
-Tamanho da equipe = 3 pessoas <br>
-Expediente = 8 horas p/dia <br>
-Prazo = Horas totais / (equipe * expediente) = 14,16 ~= 15 dias
+Tempo de sprint escolhido = 20 dias <br>
+Total = 20 dias* 8 horas p/dia* 3 pessoas = 480 horas * 70 reais= R$33600
 
 
