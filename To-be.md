@@ -1,6 +1,6 @@
 Processo To Be do Guias de Fácil Compreensão
 
-![image](https://github.com/user-attachments/assets/6600d791-bc8d-4d50-aad5-f4c6ea5f9bf6)
+![image](https://github.com/user-attachments/assets/0907d82a-3da2-42ab-bfc1-a09dfbfb27b8)
 
 Processo To Be do Gestão Financeira
 
