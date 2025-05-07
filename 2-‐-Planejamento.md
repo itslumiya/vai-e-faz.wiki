@@ -106,4 +106,5 @@ Cada Item de Configuração (IC) deve seguir o padrão de identificação:
 ## Regras para organização dos IC's no repositório do projeto
 Os IC's descritos acima estão localizados na aba "3 - Execução", sinalizadas por seus nomes
 
-## 
+## Regras para o controle de mudanças e de versionamento dos IC's.
+Todo controle de versionamento esta sendo realizado por meio do próprio GitHub, cada vesão alterada pode ser verificado através da Wiki na parte de "Revisões"
