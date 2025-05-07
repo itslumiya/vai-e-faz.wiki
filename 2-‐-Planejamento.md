@@ -42,64 +42,56 @@
 
 ---
 
-### IC-06 - PUCS
-- **Nome:** IC-06 - PUCS (Código IC-06_PUCS)
-- **Versão:** 1.1  
-- **Autor:** Livia, Márcio e Thiago  
-- **Objetivo:** Este diagrama é impactado pelos casos de uso, uma modificação pode alterar a estimativa de esforço.
-
----
-
-### IC-07 - Requisitos Não Funcionais
-- **Nome:** IC-07 - Requisitos Não Funcionais (Código IC-07_RNF)
+### IC-06 - Requisitos Não Funcionais
+- **Nome:** IC-06 - Requisitos Não Funcionais (Código IC-06_RNF)
 - **Versão:** 1.1  
 - **Autor:** Livia, Márcio e Thiago  
 - **Objetivo:** Este item impacta outras IC's de forma que se alterados, podem impactar negativamente na experiência do usuário.
 
 ---
 
-### IC-08 - Backlog de Produto
-- **Nome:** IC-08 - Backlog de Produto (Código IC-08_BacklogProduto)
+### IC-07 - Backlog de Produto
+- **Nome:** IC-07 - Backlog de Produto (Código IC-07_BacklogProduto)
 - **Versão:** 1.1
 - **Autor:** Livia, Márcio e Thiago  
 - **Objetivo:** Contém todas as histórias de usuário, com seus critérios de aceitação e priorização.
 
 ---
 
-### IC-09 - Estimativa de Complexidade
-- **Nome:** IC-09 - Estimativa de Complexidade (Código IC-09_EstimativaCasosDeUso)
+### IC-08 - Estimativa de Complexidade
+- **Nome:** IC-08 - Estimativa de Complexidade (Código IC-08_EstimativaCasosDeUso)
 - **Versão:** 1.5
 - **Autor:** Livia, Márcio e Thiago  
 - **Objetivo:** Documento contendo a estimativa de complexidade do projeto utilizando a técnica de Pontos por Casos de Uso (PCU).
 
 ---
 
-### IC-10 - Estimativa de Esforço, Prazo e Custo
-- **Nome:** IC-10 - Estimativa de Esforço, Prazo e Custo (Código IC-10_EstimativaEsforcoPrazoCusto)
+### IC-09 - Estimativa de Esforço, Prazo e Custo
+- **Nome:** IC-09 - Estimativa de Esforço, Prazo e Custo (Código IC-09_EstimativaEsforcoPrazoCusto)
 - **Versão:** 1.5  
 - **Autor:** Livia, Márcio e Thiago  
 - **Objetivo:** Planilha com a estimativa de esforço, prazo e custo do projeto com base na estimativa de complexidade.
 
 ---
 
-### IC-11 - Análise de Riscos
-- **Nome:** IC-11 - Análise de Riscos (Código IC-11_AnaliseRiscos)
+### IC-10 - Análise de Riscos
+- **Nome:** IC-10 - Análise de Riscos (Código IC-10_AnaliseRiscos)
 - **Versão:** 1.3
 - **Autor:** Livia, Márcio e Thiago  
 - **Objetivo:** Documento com a identificação, análise, mitigação e contingência dos principais riscos do projeto.
 
 ---
 
-### IC-12 - Cronograma
-- **Nome:** IC-12 - Cronograma (Código IC-12_Cronograma)
+### IC-11 - Cronograma
+- **Nome:** IC-11 - Cronograma (Código IC-11_Cronograma)
 - **Versão:** 1.1
 - **Autor:** Livia, Márcio e Thiago  
 - **Objetivo:** Documento com o cronograma detalhado do projeto com base no backlog e estimativas.
 
 ---
 
-### IC-13 - Kanban da Sprint
-- **Nome:** IC-13 - Kanban da Sprint (Código IC-13_KanbanSprint)
+### IC-12 - Kanban da Sprint
+- **Nome:** IC-12 - Kanban da Sprint (Código IC-12_KanbanSprint)
 - **Versão:** 1.1
 - **Autor:** Livia, Márcio e Thiago  
 - **Objetivo:** Quadro Kanban com as tarefas organizadas por status com base no backlog priorizado da sprint.
