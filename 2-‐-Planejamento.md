@@ -10,19 +10,19 @@
 
 ---
 
-### IC-02 - To Be
-- **Nome:** IC-02 - To Be (Código IC-02_ToBe)
-- **Versão:** 1.1  
-- **Autor:** Livia, Márcio e Thiago  
-- **Objetivo:** Este diagrama é responsável por mostrar como o processo será feito utilizando nosso aplicativo, com isso, alterar a história de usuário afeta o To be diretamente.
-
----
-
-### IC-03 - As Is
-- **Nome:** IC-03 - As Is (Código IC-03_AsIs)
+### IC-02 - As Is
+- **Nome:** IC-02 - As Is (Código IC-02_AsIs)
 - **Versão:** 1.0  
 - **Autor:** Livia, Márcio e Thiago  
 - **Objetivo:** Este diagrama é responsável por mostrar como o processo é realizado atualmente pelos stakeholders, antes da implementação do aplicativo. Qualquer modificação no entendimento do processo atual pode impactar diretamente os requisitos do sistema.
+
+---
+
+### IC-03 - To Be
+- **Nome:** IC-03 - To Be (Código IC-03_ToBe)
+- **Versão:** 1.1  
+- **Autor:** Livia, Márcio e Thiago  
+- **Objetivo:** Este diagrama é responsável por mostrar como o processo será feito utilizando nosso aplicativo, com isso, alterar a história de usuário afeta o To be diretamente.
 
 ---
 
