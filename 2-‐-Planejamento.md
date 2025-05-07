@@ -104,7 +104,10 @@ Cada Item de Configuração (IC) deve seguir o padrão de identificação:
 - Versão: Adicionada ao nome do arquivo, como sufixo (ex: _v1.0).
 
 ## Regras para organização dos IC's no repositório do projeto
-Os IC's descritos acima estão localizados na aba "3 - Execução", sinalizadas por seus nomes
+Os IC's descritos acima estão localizados nos seguintes paths:
+- **IC-01 - Canvas**: [1 - Iniciação](https://github.com/itslumiya/vai-e-faz/wiki/1-%E2%80%90-Inicia%C3%A7%C3%A3o)
+- **IC-07 - Backlog de Produto e IC-12 - Quadro Kanban:** [Kanban](https://github.com/users/itslumiya/projects/1)
+Os demais se encontram na aba "3 - Execução", sinalizadas por seus nomes
 
 ## Regras para o controle de mudanças e de versionamento dos IC's.
 Todo controle de versionamento esta sendo realizado por meio do próprio GitHub, cada vesão alterada pode ser verificado através da Wiki na parte de "Revisões"
