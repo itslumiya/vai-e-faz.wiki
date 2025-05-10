@@ -46,26 +46,10 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl65
-	{color:#222222;
-	font-size:12.0pt;
-	font-weight:700;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	text-align:center;
-	vertical-align:middle;
-	background:white;
-	mso-pattern:black none;
-	white-space:normal;}
-.xl66
-	{color:#222222;
-	font-size:12.0pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	vertical-align:middle;
-	background:white;
-	mso-pattern:black none;
-	white-space:normal;}
+.xl63
+	{font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;}
 -->
 </style>
 </head>
@@ -73,11 +57,13 @@ td
 <body link="#467886" vlink="#96607D">
 
 
-ID | Descrição do Risco | Fonte | Mitigação | Contingência | Probabilidade | Impacto | Importância
--- | -- | -- | -- | -- | -- | -- | --
-RISK01 | Preocupações   dos usuários com privacidade de dados pessoais e financeiros | Pessoa | Transparência   no uso de dados e destaque para a política de privacidade | Criptografia de   dados sensíveis e opção de exclusão de dados | Alta | Alta | Alta
-RISK02 | Contéudos ou   ferramentas  disponibilizadas não   satisfazem o usuário | Projeto | Criar o   conteúdo com base em pesquisa e entrevista com nosso publico alvo | Manter a   curadoria para atualização de conteúdo e permitir sugestões via feedback | Alta | Média | Alta
-RISK03 | O app pode ter   baixa performance em celulares com hardware mais limitado | Tecnologia | Otimização do   código | Limitar   recursos em dispositivos não suportados. | Média | Baixa | Baixa
+ID | Descrição | Plano de mitigação | Plano de contingencia
+-- | -- | -- | --
+RISK01 | Preocupações   dos usuários com privacidade de dados pessoais e financeiros | Transparência   no uso de dados e destaque para a política de privacidade | Criptografia de dados sensíveis e opção de exclusão de dados
+RISK02 | Contéudos ou ferramentas    disponibilizadas não satisfazem o usuário | Criar   o conteúdo com base em pesquisa e entrevista com nosso publico alvo | Manter   a curadoria para atualização de conteúdo e permitir sugestões via feedback
+RISK03 | O app pode ter baixa performance em celulares com hardware mais limitado | Otimização   do código | Limitar   recursos em dispositivos não suportados.
+RISK04 | Indisponibilidade dos membros da equipe | 20% de acrescimo no tempo do projeto | Renegociação de prazos
+RISK05 | Indisponibilidade do ambiente onde a aplicação esta hospedado | Acordo de SLA | Migração da cloud
 
 
 
