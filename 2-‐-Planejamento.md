@@ -1,114 +1,55 @@
 # Planejamento
 
-## IC's
+## Backlog
 
-### IC-01 - Canvas
-- **Nome:** IC-01 - Canvas (Código IC-01_Canvas)
-- **Versão:** 1.0  
-- **Autor:** Livia, Márcio e Thiago  
-- **Objetivo:** Este diagrama possui diversos detalhes sobre o projeto como um todo que pode ser impactado por diversos outros IC's.
 
----
+## Histórias de Usuário
+| ID  | Requisito atrelado | História | Prioridade |
+| --- | ------------------ | -------- | ---------- |
+| H1  | RF01 | **Como:** usuário, eu quero ter acesso a guias de fácil compreensão <br>**Dado:** Usuário logado e guias disponíveis <br>**Quando:** Usuário clicar nos guias <br>**Então:** Guia disponível para o usuário | Alta |
+| H2  | RF02 | **Como:** usuário, eu quero ter a possibilidade de inserir minhas despesas, separadas por categoria, em uma ferramenta de monitoramento <br>**Dado:** Usuário logado <br>**Quando:** Usuário selecionar a ferramenta e inserir uma despesa <br>**Então:** O sistema armazena minha despesa cadastrada | Alta |
+| H3  | RF02 | **Como:** usuário, eu quero visualizar de forma simples minhas despesas mensais com possibilidade de filtro por categoria <br>**Dado:** Usuário logado, ferramenta selecionada e com alguma despesa cadastrada com categoria incluída <br>**Quando:** Usuário selecionar a ferramenta e filtrar por categorias <br>**Então:** Sistema exibe um gráfico com os gastos com uma separação visual de categoria por cor | Alta |
+| H4  | RF03 | **Como:** usuário, quero poder inserir itens em uma lista de mercado virtual <br>**Dado:** Usuário logado e ferramenta selecionada <br>**Quando:** Usuário selecionar a ferramenta e inserir um item <br>**Então:** Sistema deve armazenar item inserido | Média |
+| H5  | RF03 | **Como:** usuário, quero poder visualizar minha lista de mercado virtual <br>**Dado:** Usuário logado <br>**Quando:** Usuário selecionar a ferramenta <br>**Então:** Sistema deve exibir a lista | Média |
+| H6  | RF03 | **Como:** usuário, quero poder excluir itens da minha lista de mercado virtual <br>**Dado:** Usuário logado, ferramenta selecionada e ter pelo menos 1 item na lista <br>**Quando:** Usuário selecionar um item da lista <br>**Então:** Sistema deve excluir item inserido na lista | Média |
+| H7  | RF04 | **Como:** usuário, quero poder consultar locais de interesse nas proximidades (Hospital, Farmácia, Mercado, Restaurantes), separados por filtro <br>**Dado:** Usuário logado, ferramenta selecionada e estar compartilhando a localização com o aplicativo <br>**Quando:** Usuário selecionar a ferramenta <br>**Então:** Sistema exibe um mapa mostrando APENAS os locais de interesse, dependendo do filtro | Média |
+| H8  | RF05 | **Como:** usuário quero poder visualizar e interagir com posts presentes em fórum <br>**Dado:** Usuário logado, ferramenta selecionada e pelo menos um post publicado no fórum <br>**Quando:** Usuário selecionar a ferramenta <br>**Então:** Sistema exibe a página de feed do fórum | Média |
+| H9  | RF05 | **Como:** usuário quero poder incluir posts em fórum, com marcação de categoria <br>**Dado:** Usuário logado e ferramenta selecionada <br>**Quando:** Usuário acessar o fórum e selecionar a opção de incluir um post <br>**Então:** Sistema deve incluir e exibir o post do usuário no feed | Média |
+| H10 | RF06 | **Como:** usuário, quero poder pesquisar por materiais de superfície em uma ferramenta e receber uma lista de produtos de limpeza compatíveis <br>**Dado:** Usuário logado e ferramenta selecionada <br>**Quando:** Usuário pesquisar pelo tipo de material da mobília ou superfície <br>**Então:** Sistema retorna quais componentes químicos podem corroer a superfície, quais são recomendados e lista produtos conhecidos que atendem os requisitos | Média |
+| H11 | RF07 | **Como:** usuário, quero poder inserir as cores que irei utilizar em um ciclo da máquina de lavar roupa para verificar se são compatíveis <br>**Dado:** Usuário logado e ferramenta selecionada <br>**Quando:** Usuário inserir as cores do ciclo da máquina na ferramenta <br>**Então:** Sistema retorna um OK se as cores são compatíveis e um não OK caso não sejam. Separando quais cores podem ser misturadas dentre as inseridas | Média |
+| H12 | RF08 | **Como:** usuário, quero poder visualizar um calendário com meus lembretes e datas importantes <br>**Dado:** Usuário logado <br>**Quando:** Usuário selecionar a ferramenta <br>**Então:** Sistema exibe o calendário com lembretes | Média |
 
-### IC-02 - As Is
-- **Nome:** IC-02 - As Is (Código IC-02_AsIs)
-- **Versão:** 1.0  
-- **Autor:** Livia, Márcio e Thiago  
-- **Objetivo:** Este diagrama é responsável por mostrar como o processo é realizado atualmente pelos stakeholders, antes da implementação do aplicativo. Qualquer modificação no entendimento do processo atual pode impactar diretamente os requisitos do sistema.
+## Análise de PUC's
+Caso   de uso | Tipo de interação | Regras de negócio | Entidades | Tipos de manipulação | Totals     PNAS | PA | DA | PUC
+-- | -- | -- | -- | -- | -- | -- | -- | --
+UC01 - Cadastrar Usuário | Complexa - Cliente interagindo   com front end     Média - API para autenticação | N/A | Simples -   Apenas cliente | Média - Criação   de usuário | 8 | 8 | 18 | 4
+UC02   - Autenticar Usuário | Complexa   - Cliente interagindo com front end     Média - Autenticaçõ resolvida pela api | N/A | Simples - Apenas Cliente | Complexa - Validação de dados | 9 | 9 | 18 | 4,5
+UC03 - Acessar Guias | Complexa - Cliente interagindo   com interface     Média - Requisição de conteúdo interna | É necessário   estar logado para acessar o contéudo | Simples -   Apenas cliente | Simples -   Leitura de conteúdo | 8 | 8 | 18 | 4
+UC04   - Ferramenta de gestão financeira | Complexa   - Cliente interagindo com interface     Média - Acesso a ferramenta | N/A | Simlples - Apenas cliente | Complexa - Inserção, leitura e atualização de dados | 9 | 9 | 18 | 4,5
 
----
+### Esforço, prazo e custo
+PUC Total = 17 <br>
+Horas por PUC = 20 <br>
+Mínimo de horas = 340 <br>
+Valor hora = R$70,00 <br>
+Expediente = 8 horas por dia <br>
+Equipe = 3 pessoas <br>
+Prazo minimo = horas totais / (equipe * expediente) = 14,16 ~= 15 dias <br>
+<br>
+Tempo de sprint escolhido = 20 dias <br>
+Total = 20 dias* 8 horas p/dia* 3 pessoas = 480 horas * 70 reais= R$33600
 
-### IC-03 - To Be
-- **Nome:** IC-03 - To Be (Código IC-03_ToBe)
-- **Versão:** 1.1  
-- **Autor:** Livia, Márcio e Thiago  
-- **Objetivo:** Este diagrama é responsável por mostrar como o processo será feito utilizando nosso aplicativo, com isso, alterar a história de usuário afeta o To be diretamente.
+## Cronograma
+![CronogramaSprint1](https://github.com/user-attachments/assets/4cc7d905-9f67-4799-b597-a6ee0101e09a)
 
----
+## Kanban ([link para o Kanban](https://github.com/users/itslumiya/projects/1/views/1))
+![image](https://github.com/user-attachments/assets/5695d859-410a-4b6c-9030-31e87d426a3b)
 
-### IC-04 - Casos de Uso (Diagrama e Especificações)
-- **Nome:** IC-04 - Casos de Uso (Diagrama e Especificações) (Código IC-04_UC)
-- **Versão:** 1.0  
-- **Autor:** Livia, Márcio e Thiago  
-- **Objetivo:** Os casos de uso são impactados diretamente pelos To be's e pelas histórias de usuário.
-
----
-
-### IC-05 - Histórias de Usuário
-- **Nome:** IC-05 - Histórias de Usuário (Código IC-05_HU)
-- **Versão:** 1.0  
-- **Autor:** Livia, Márcio e Thiago  
-- **Objetivo:** Este diagrama dita a experiência do usuário, alterar ela causa impacto significativo em todas etapas do projeto como um todo.
-
----
-
-### IC-06 - Requisitos Não Funcionais
-- **Nome:** IC-06 - Requisitos Não Funcionais (Código IC-06_RNF)
-- **Versão:** 1.1  
-- **Autor:** Livia, Márcio e Thiago  
-- **Objetivo:** Este item impacta outras IC's de forma que se alterados, podem impactar negativamente na experiência do usuário.
-
----
-
-### IC-07 - Backlog de Produto
-- **Nome:** IC-07 - Backlog de Produto (Código IC-07_BacklogProduto)
-- **Versão:** 1.1
-- **Autor:** Livia, Márcio e Thiago  
-- **Objetivo:** Contém todas as histórias de usuário, com seus critérios de aceitação e priorização.
-
----
-
-### IC-08 - Estimativa de Complexidade
-- **Nome:** IC-08 - Estimativa de Complexidade (Código IC-08_EstimativaCasosDeUso)
-- **Versão:** 1.5
-- **Autor:** Livia, Márcio e Thiago  
-- **Objetivo:** Documento contendo a estimativa de complexidade do projeto utilizando a técnica de Pontos por Casos de Uso (PCU).
-
----
-
-### IC-09 - Estimativa de Esforço, Prazo e Custo
-- **Nome:** IC-09 - Estimativa de Esforço, Prazo e Custo (Código IC-09_EstimativaEsforcoPrazoCusto)
-- **Versão:** 1.5  
-- **Autor:** Livia, Márcio e Thiago  
-- **Objetivo:** Planilha com a estimativa de esforço, prazo e custo do projeto com base na estimativa de complexidade.
-
----
-
-### IC-10 - Análise de Riscos
-- **Nome:** IC-10 - Análise de Riscos (Código IC-10_AnaliseRiscos)
-- **Versão:** 1.3
-- **Autor:** Livia, Márcio e Thiago  
-- **Objetivo:** Documento com a identificação, análise, mitigação e contingência dos principais riscos do projeto.
-
----
-
-### IC-11 - Cronograma
-- **Nome:** IC-11 - Cronograma (Código IC-11_Cronograma)
-- **Versão:** 1.1
-- **Autor:** Livia, Márcio e Thiago  
-- **Objetivo:** Documento com o cronograma detalhado do projeto com base no backlog e estimativas.
-
----
-
-### IC-12 - Kanban da Sprint
-- **Nome:** IC-12 - Kanban da Sprint (Código IC-12_KanbanSprint)
-- **Versão:** 1.1
-- **Autor:** Livia, Márcio e Thiago  
-- **Objetivo:** Quadro Kanban com as tarefas organizadas por status com base no backlog priorizado da sprint.
-
-## Diretrizes para identificação dos IC's do projeto
-Cada Item de Configuração (IC) deve seguir o padrão de identificação:
-- Prefixo: IC-XX — onde XX é o número sequencial do item.
-- Nome do artefato: Reflete o conteúdo ou tipo do IC.
-- Separador: Usa underline _ entre o código e o nome.
-- Versão: Adicionada ao nome do arquivo, como sufixo (ex: _v1.0).
-
-## Regras para organização dos IC's no repositório do projeto
-Os IC's descritos acima estão localizados nos seguintes paths:
-- **IC-01 - Canvas**: [1 - Iniciação](https://github.com/itslumiya/vai-e-faz/wiki/1-%E2%80%90-Inicia%C3%A7%C3%A3o)
-- **IC-07 - Backlog de Produto e IC-12 - Quadro Kanban:** [Kanban](https://github.com/users/itslumiya/projects/1)
-
-Os demais se encontram na aba "3 - Execução", sinalizadas por seus nomes
-
-## Regras para o controle de mudanças e de versionamento dos IC's.
-Todo controle de versionamento esta sendo realizado por meio do próprio GitHub, cada vesão alterada pode ser verificado através da Wiki na parte de "Revisões"
+## Análise de Riscos
+ID | Descrição | Plano de mitigação | Plano de contingencia
+-- | -- | -- | --
+RISK01 | Preocupações   dos usuários com privacidade de dados pessoais e financeiros | Transparência   no uso de dados e destaque para a política de privacidade | Criptografia de dados sensíveis e opção de exclusão de dados
+RISK02 | Contéudos ou ferramentas    disponibilizadas não satisfazem o usuário | Criar   o conteúdo com base em pesquisa e entrevista com nosso publico alvo | Manter   a curadoria para atualização de conteúdo e permitir sugestões via feedback
+RISK03 | O app pode ter baixa performance em celulares com hardware mais limitado | Otimização   do código | Limitar   recursos em dispositivos não suportados.
+RISK04 | Indisponibilidade dos membros da equipe | 20% de acrescimo no tempo do projeto | Renegociação de prazos
+RISK05 | Indisponibilidade do ambiente onde a aplicação esta hospedado | Acordo de SLA | Migração da cloud
