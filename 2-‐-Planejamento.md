@@ -1,7 +1,5 @@
-## Backlog
+## Backlog e Histórias de Usuário
 
-
-## Histórias de Usuário
 | ID  | Requisito atrelado | História | Prioridade |
 | --- | ------------------ | -------- | ---------- |
 | H1  | RF01 | **Como:** usuário, eu quero ter acesso a guias de fácil compreensão <br>**Dado:** Usuário logado e guias disponíveis <br>**Quando:** Usuário clicar nos guias <br>**Então:** Guia disponível para o usuário | Alta |
